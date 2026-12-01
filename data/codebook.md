@@ -40,3 +40,14 @@ https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data
 - Midsize car: Camry, Accord, Altima, Sonata, Fusion, Malibu
 - SUV: RAV4, CR-V, Rogue, Escape, Equinox, Forester, Wrangler, Grand Cherokee, Explorer, Highlander, 4Runner
 - Pickup: F-150, Silverado, Ram 1500, Sierra, Tacoma, Tundra
+
+**Variables made in `R/04_analysis.R`** (not saved in the data file)
+
+| Variable | Meaning | Unit |
+|---|---|---|
+| `log_price` | log(`price`), the outcome of Table 1 | log dollars |
+| `age_young` | `car_age` up to 5, i.e. min(`car_age`, 5) | Years (1–5) |
+| `age_old` | Years of age after 5, i.e. max(`car_age` − 5, 0) | Years (0–10) |
+| `miles_per_year` | `odometer` / `car_age` / 1,000 | Thousand miles per year |
+| `cond` | `condition` grouped: good or better (new, like new, excellent, good), fair, salvage, missing | Category |
+| `clean_title` | `title_status` is "clean" | 1 = yes, 0 = no (missing counts as 0) |

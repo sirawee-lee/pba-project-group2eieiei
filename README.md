@@ -16,6 +16,7 @@ PBA Fall 2026 team project, Group 2
 
 - Milestone 2 proposal: [proposal.md](proposal.md)
 - Milestone 3 first look (figures + write-up): [milestone3.md](milestone3.md)
+- Milestone 4 first analysis (table + write-up): [milestone4.md](milestone4.md)
 - Codebook: [data/codebook.md](data/codebook.md)
 
 ## How to run
@@ -26,6 +27,7 @@ Open `pba-project-group2eieiei.Rproj` in RStudio and run:
 source("R/01_clean_data.R")  # downloads the raw data (1.4 GB) and makes data/vehicles_clean.csv.gz
 source("R/02_first_look.R")  # 5-year loss by model and by buying age
 source("R/03_figures.R")     # Milestone 3 figures, saved in figures/
+source("R/04_analysis.R")    # Milestone 4 regression table + bootstrap CI, saved in output/ (takes about 2 min)
 ```
 
-The cleaned file is already in the repo, so you can skip the first step and run `R/02_first_look.R` and `R/03_figures.R` directly.
+The cleaned file is already in the repo, so you can skip the first step and run the other scripts directly.
