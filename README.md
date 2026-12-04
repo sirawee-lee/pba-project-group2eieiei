@@ -32,3 +32,10 @@ source("R/05_robustness.R")  # check: same model without model years 2019-2021 (
 ```
 
 The cleaned file is already in the repo, so you can skip the first step and run the other scripts directly.
+
+## Main result so far
+
+Pickups keep their value best when they are young. In their first 5 years, pickups lose
+about 6% of their price per year, but compact cars lose about 11% (difference: 5.2
+percentage points, 95% CI 4.1 to 6.3). After age 5, all segments lose about 11-12% per
+year. See Table 1 in [milestone4.md](milestone4.md) and `output/table1_depreciation.md`.
