@@ -16,7 +16,8 @@ if (!file.exists(raw_file)) {
   options(timeout = 3600)
   zip_file <- file.path(raw_dir, "vehicles.zip")
   download.file(
-    "https://www.kaggle.com/api/v1/datasets/download/austinreese/craigslist-carstrucks-data",
+    # version 10 = the April-May 2021 data (426,880 rows); newer versions have other data
+    "https://www.kaggle.com/api/v1/datasets/download/austinreese/craigslist-carstrucks-data?datasetVersionNumber=10",
     zip_file, mode = "wb"
   )
   unzip(zip_file, exdir = raw_dir)
