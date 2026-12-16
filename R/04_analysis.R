@@ -138,8 +138,8 @@ tab <- bind_rows(rows) |>
   ))
 
 print(tab, n = Inf)
-write_csv(tab, "output/table1_depreciation.csv")
-writeLines(knitr::kable(tab, format = "pipe", align = "lrrr"), "output/table1_depreciation.md")
+write_csv(tab, "output/table2_depreciation.csv")
+writeLines(knitr::kable(tab, format = "pipe", align = "lrrr"), "output/table2_depreciation.md")
 
 ## numbers for the write-up
 # control variables in model 3
